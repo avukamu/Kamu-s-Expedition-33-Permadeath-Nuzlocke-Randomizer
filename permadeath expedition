@@ -11,9 +11,9 @@ Disable change size of encounters that don't contain randomized enemies
 Disable Randomize merchant fights
 Disable Tie loot drops to encounter instead of enemies
 Disable Include cut content
-Disable enemy onslaught
-Disable ensure that boss encounters have at least one boss
-Enable Reduce boss repetition
+Disable Enemy onslaught
+Enable Ensure that boss encounters have at least one boss
+Disable Reduce boss repetition
 
 Enemy settings:
 {
