@@ -1,0 +1,65 @@
+Rules:
+1) If a character dies, they're dead.  Dead dead. Dead dead dead.
+  a. Gustave and Verso count as two separate characters
+2) No healing outside of Battle
+3) Can only access camp to upgrade weapons/passives if the alive party members are full HP only.
+4) No OOBs/stats glitches (not that it's possible on current patch anyways)
+
+Randomizer Settings:
+Enable Randomize encounter sizes from 1 to 3
+Disable change size of encounters that don't contain randomized enemies
+Disable Randomize merchant fights
+Disable Tie loot drops to encounter instead of enemies
+Disable Include cut content
+Disable enemy onslaught
+Disable ensure that boss encounters have at least one boss
+Enable Reduce boss repetition
+
+Enemy settings:
+{
+  "NotRandomized": [
+    "White-haired Man (Stone Wave Cliffs)",
+    "The Curator - Jump Tutorial (The Manor)",
+    "The Curator - Jump Tutorial 2 (The Manor)",
+    "Portier - Lune Tutorial 1 (Spring Meadows)",
+    "Portier - Lune Tutorial 2 (Spring Meadows)"
+  ],
+  "Excluded": [
+    "Gimmick/Tutorial Enemies",
+    "Mimes",
+    "Petanks"
+  ],
+  "CustomPlacement": {
+    "Regular": {
+      "Regular": 0.9,
+      "All Bosses": 0.1
+    },
+    "Weak Regular": {
+      "Weak Regular": 0.9,
+      "All Bosses": 0.1
+    },
+    "Elusive Regular": {
+      "Elusive Regular": 0.9,
+      "All Bosses": 0.1
+    },
+    "Strong Regular": {
+      "Strong Regular": 0.9,
+      "All Bosses": 0.1
+    },
+    "Minibosses": {
+      "Minibosses": 1.0
+    },
+    "Non-Chromatic Bosses": {
+      "Non-Chromatic Bosses": 1.0
+    },
+    "Chromatic Bosses": {
+      "Chromatic Bosses": 1.0
+    },
+    "Petanks": {
+      "Petanks": 1.0
+    }
+  },
+  "FrequencyAdjustments": {
+    "Cut Content Enemies": 0.2
+  }
+}
